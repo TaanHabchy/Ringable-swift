@@ -184,7 +184,7 @@ private struct FriendRow: View {
             }
             .buttonStyle(.borderedProminent)
             .clipShape(Circle())
-            .disabled(!friend.isAvailable)
+            .disabled(!friend.isAvailable || friend.phoneNumber.isEmpty)
             .accessibilityLabel("Call \(friend.name)")
         }
         .padding(.vertical, 6)
